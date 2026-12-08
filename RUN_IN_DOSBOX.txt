@@ -1,0 +1,8 @@
+1. Install DOSBox 0.74-3 or later (dosbox.com).
+2. Start DOSBox and type:
+       mount c C:\path\to\this\folder
+       c:
+       MARIO
+3. If the game feels slow press Ctrl+F12 a few times, or set cycles=max in the DOSBox config.
+4. Esc on the title screen (or EXIT) leaves to DOS. Ctrl+F5 takes a screenshot (for the report).
+To rebuild (optional): install NASM, then run build.bat (nasm -f bin mario.asm -o MARIO.COM).
